@@ -1,8 +1,8 @@
 # news-26-b101-numbers — The World in One Page
 
 [![make.fun bounty](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
-[![make.fun rank](https://make.fun/badge/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![make.fun reward](https://make.fun/badge/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b101-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b101-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 Entry for the make.fun bounty **news-image-20261126** — "Sum up 26
 November's world news in one image". Repository:
